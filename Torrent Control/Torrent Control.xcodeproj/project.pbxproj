@@ -1,0 +1,1027 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D981989E2FE31FE900E6A70D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D981989D2FE31FE900E6A70D /* AppDelegate.swift */; };
+		D98198A02FE31FE900E6A70D /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D981989F2FE31FE900E6A70D /* SceneDelegate.swift */; };
+		D98198A32FE31FE900E6A70D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D98198A12FE31FE900E6A70D /* LaunchScreen.storyboard */; };
+		D98198A62FE31FE900E6A70D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D98198A42FE31FE900E6A70D /* Main.storyboard */; };
+		D98198AF2FE31FE900E6A70D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D98198AE2FE31FE900E6A70D /* AppDelegate.swift */; };
+		D98198B22FE31FE900E6A70D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D98198B02FE31FE900E6A70D /* Main.storyboard */; };
+		D98198B92FE31FE900E6A70D /* Torrent Control Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D98198B82FE31FE900E6A70D /* Torrent Control Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D98198C32FE31FE900E6A70D /* Torrent Control Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D98198C22FE31FE900E6A70D /* Torrent Control Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D98198C82FE31FE900E6A70D /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = D981988D2FE31FE700E6A70D /* Main.html */; };
+		D98198C92FE31FE900E6A70D /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = D981988D2FE31FE700E6A70D /* Main.html */; };
+		D98198CA2FE31FE900E6A70D /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = D981988F2FE31FE700E6A70D /* Icon.png */; };
+		D98198CB2FE31FE900E6A70D /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = D981988F2FE31FE700E6A70D /* Icon.png */; };
+		D98198CC2FE31FE900E6A70D /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = D98198902FE31FE700E6A70D /* Style.css */; };
+		D98198CD2FE31FE900E6A70D /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = D98198902FE31FE700E6A70D /* Style.css */; };
+		D98198CE2FE31FE900E6A70D /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198912FE31FE700E6A70D /* Script.js */; };
+		D98198CF2FE31FE900E6A70D /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198912FE31FE700E6A70D /* Script.js */; };
+		D98198D02FE31FE900E6A70D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D98198922FE31FE700E6A70D /* ViewController.swift */; };
+		D98198D12FE31FE900E6A70D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D98198922FE31FE700E6A70D /* ViewController.swift */; };
+		D98198D22FE31FE900E6A70D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D98198932FE31FE900E6A70D /* Assets.xcassets */; };
+		D98198D32FE31FE900E6A70D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D98198932FE31FE900E6A70D /* Assets.xcassets */; };
+		D98198D42FE31FE900E6A70D /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D98198952FE31FE900E6A70D /* SafariWebExtensionHandler.swift */; };
+		D98198D52FE31FE900E6A70D /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D98198952FE31FE900E6A70D /* SafariWebExtensionHandler.swift */; };
+		D98198F12FE31FE900E6A70D /* util.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198E72FE31FE900E6A70D /* util.js */; };
+		D98198F22FE31FE900E6A70D /* index.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198E82FE31FE900E6A70D /* index.js */; };
+		D98198F32FE31FE900E6A70D /* base64.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198E92FE31FE900E6A70D /* base64.js */; };
+		D98198F42FE31FE900E6A70D /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = D98198EA2FE31FE900E6A70D /* manifest.json */; };
+		D98198F52FE31FE900E6A70D /* view in Resources */ = {isa = PBXBuildFile; fileRef = D98198EB2FE31FE900E6A70D /* view */; };
+		D98198F62FE31FE900E6A70D /* lib in Resources */ = {isa = PBXBuildFile; fileRef = D98198EC2FE31FE900E6A70D /* lib */; };
+		D98198F72FE31FE900E6A70D /* content-script.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198ED2FE31FE900E6A70D /* content-script.js */; };
+		D98198F82FE31FE900E6A70D /* background.html in Resources */ = {isa = PBXBuildFile; fileRef = D98198EE2FE31FE900E6A70D /* background.html */; };
+		D98198F92FE31FE900E6A70D /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = D98198EF2FE31FE900E6A70D /* _locales */; };
+		D98198FA2FE31FE900E6A70D /* icon in Resources */ = {isa = PBXBuildFile; fileRef = D98198F02FE31FE900E6A70D /* icon */; };
+		D98198FB2FE31FE900E6A70D /* util.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198E72FE31FE900E6A70D /* util.js */; };
+		D98198FC2FE31FE900E6A70D /* index.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198E82FE31FE900E6A70D /* index.js */; };
+		D98198FD2FE31FE900E6A70D /* base64.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198E92FE31FE900E6A70D /* base64.js */; };
+		D98198FE2FE31FE900E6A70D /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = D98198EA2FE31FE900E6A70D /* manifest.json */; };
+		D98198FF2FE31FE900E6A70D /* view in Resources */ = {isa = PBXBuildFile; fileRef = D98198EB2FE31FE900E6A70D /* view */; };
+		D98199002FE31FE900E6A70D /* lib in Resources */ = {isa = PBXBuildFile; fileRef = D98198EC2FE31FE900E6A70D /* lib */; };
+		D98199012FE31FE900E6A70D /* content-script.js in Resources */ = {isa = PBXBuildFile; fileRef = D98198ED2FE31FE900E6A70D /* content-script.js */; };
+		D98199022FE31FE900E6A70D /* background.html in Resources */ = {isa = PBXBuildFile; fileRef = D98198EE2FE31FE900E6A70D /* background.html */; };
+		D98199032FE31FE900E6A70D /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = D98198EF2FE31FE900E6A70D /* _locales */; };
+		D98199042FE31FE900E6A70D /* icon in Resources */ = {isa = PBXBuildFile; fileRef = D98198F02FE31FE900E6A70D /* icon */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D98198BA2FE31FE900E6A70D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D98198872FE31FE700E6A70D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D98198B72FE31FE900E6A70D;
+			remoteInfo = "Torrent Control Extension (iOS)";
+		};
+		D98198C42FE31FE900E6A70D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D98198872FE31FE700E6A70D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D98198C12FE31FE900E6A70D;
+			remoteInfo = "Torrent Control Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D98198DB2FE31FE900E6A70D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D98198B92FE31FE900E6A70D /* Torrent Control Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198E22FE31FE900E6A70D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D98198C32FE31FE900E6A70D /* Torrent Control Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D981988E2FE31FE700E6A70D /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		D981988F2FE31FE700E6A70D /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		D98198902FE31FE700E6A70D /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		D98198912FE31FE700E6A70D /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		D98198922FE31FE700E6A70D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		D98198932FE31FE900E6A70D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D98198952FE31FE900E6A70D /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		D981989A2FE31FE900E6A70D /* Torrent Control.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Torrent Control.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D981989D2FE31FE900E6A70D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D981989F2FE31FE900E6A70D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D98198A22FE31FE900E6A70D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D98198A52FE31FE900E6A70D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D98198A72FE31FE900E6A70D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D98198AC2FE31FE900E6A70D /* Torrent Control.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Torrent Control.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D98198AE2FE31FE900E6A70D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D98198B12FE31FE900E6A70D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D98198B32FE31FE900E6A70D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D98198B82FE31FE900E6A70D /* Torrent Control Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Torrent Control Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D98198BD2FE31FE900E6A70D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D98198C22FE31FE900E6A70D /* Torrent Control Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Torrent Control Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D98198C72FE31FE900E6A70D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D98198E72FE31FE900E6A70D /* util.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = util.js; path = Resources/util.js; sourceTree = "<group>"; };
+		D98198E82FE31FE900E6A70D /* index.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = index.js; path = Resources/index.js; sourceTree = "<group>"; };
+		D98198E92FE31FE900E6A70D /* base64.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = base64.js; path = Resources/base64.js; sourceTree = "<group>"; };
+		D98198EA2FE31FE900E6A70D /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		D98198EB2FE31FE900E6A70D /* view */ = {isa = PBXFileReference; lastKnownFileType = folder; name = view; path = Resources/view; sourceTree = "<group>"; };
+		D98198EC2FE31FE900E6A70D /* lib */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lib; path = Resources/lib; sourceTree = "<group>"; };
+		D98198ED2FE31FE900E6A70D /* content-script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = "content-script.js"; path = "Resources/content-script.js"; sourceTree = "<group>"; };
+		D98198EE2FE31FE900E6A70D /* background.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = background.html; path = Resources/background.html; sourceTree = "<group>"; };
+		D98198EF2FE31FE900E6A70D /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = Resources/_locales; sourceTree = "<group>"; };
+		D98198F02FE31FE900E6A70D /* icon */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icon; path = Resources/icon; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D98198972FE31FE900E6A70D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198A92FE31FE900E6A70D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198B52FE31FE900E6A70D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198BF2FE31FE900E6A70D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D98198862FE31FE700E6A70D = {
+			isa = PBXGroup;
+			children = (
+				D981988B2FE31FE700E6A70D /* Shared (App) */,
+				D98198942FE31FE900E6A70D /* Shared (Extension) */,
+				D981989C2FE31FE900E6A70D /* iOS (App) */,
+				D98198AD2FE31FE900E6A70D /* macOS (App) */,
+				D98198BC2FE31FE900E6A70D /* iOS (Extension) */,
+				D98198C62FE31FE900E6A70D /* macOS (Extension) */,
+				D981989B2FE31FE900E6A70D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D981988B2FE31FE700E6A70D /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				D98198922FE31FE700E6A70D /* ViewController.swift */,
+				D98198932FE31FE900E6A70D /* Assets.xcassets */,
+				D981988C2FE31FE700E6A70D /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		D981988C2FE31FE700E6A70D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D981988D2FE31FE700E6A70D /* Main.html */,
+				D981988F2FE31FE700E6A70D /* Icon.png */,
+				D98198902FE31FE700E6A70D /* Style.css */,
+				D98198912FE31FE700E6A70D /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D98198942FE31FE900E6A70D /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				D98198E62FE31FE900E6A70D /* Resources */,
+				D98198952FE31FE900E6A70D /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		D981989B2FE31FE900E6A70D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D981989A2FE31FE900E6A70D /* Torrent Control.app */,
+				D98198AC2FE31FE900E6A70D /* Torrent Control.app */,
+				D98198B82FE31FE900E6A70D /* Torrent Control Extension.appex */,
+				D98198C22FE31FE900E6A70D /* Torrent Control Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D981989C2FE31FE900E6A70D /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				D981989D2FE31FE900E6A70D /* AppDelegate.swift */,
+				D981989F2FE31FE900E6A70D /* SceneDelegate.swift */,
+				D98198A12FE31FE900E6A70D /* LaunchScreen.storyboard */,
+				D98198A42FE31FE900E6A70D /* Main.storyboard */,
+				D98198A72FE31FE900E6A70D /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		D98198AD2FE31FE900E6A70D /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				D98198AE2FE31FE900E6A70D /* AppDelegate.swift */,
+				D98198B02FE31FE900E6A70D /* Main.storyboard */,
+				D98198B32FE31FE900E6A70D /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		D98198BC2FE31FE900E6A70D /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				D98198BD2FE31FE900E6A70D /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		D98198C62FE31FE900E6A70D /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				D98198C72FE31FE900E6A70D /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		D98198E62FE31FE900E6A70D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D98198E72FE31FE900E6A70D /* util.js */,
+				D98198E82FE31FE900E6A70D /* index.js */,
+				D98198E92FE31FE900E6A70D /* base64.js */,
+				D98198EA2FE31FE900E6A70D /* manifest.json */,
+				D98198EB2FE31FE900E6A70D /* view */,
+				D98198EC2FE31FE900E6A70D /* lib */,
+				D98198ED2FE31FE900E6A70D /* content-script.js */,
+				D98198EE2FE31FE900E6A70D /* background.html */,
+				D98198EF2FE31FE900E6A70D /* _locales */,
+				D98198F02FE31FE900E6A70D /* icon */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D98198992FE31FE900E6A70D /* Torrent Control (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D98198DC2FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control (iOS)" */;
+			buildPhases = (
+				D98198962FE31FE900E6A70D /* Sources */,
+				D98198972FE31FE900E6A70D /* Frameworks */,
+				D98198982FE31FE900E6A70D /* Resources */,
+				D98198DB2FE31FE900E6A70D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D98198BB2FE31FE900E6A70D /* PBXTargetDependency */,
+			);
+			name = "Torrent Control (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Torrent Control (iOS)";
+			productReference = D981989A2FE31FE900E6A70D /* Torrent Control.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D98198AB2FE31FE900E6A70D /* Torrent Control (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D98198E32FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control (macOS)" */;
+			buildPhases = (
+				D98198A82FE31FE900E6A70D /* Sources */,
+				D98198A92FE31FE900E6A70D /* Frameworks */,
+				D98198AA2FE31FE900E6A70D /* Resources */,
+				D98198E22FE31FE900E6A70D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D98198C52FE31FE900E6A70D /* PBXTargetDependency */,
+			);
+			name = "Torrent Control (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Torrent Control (macOS)";
+			productReference = D98198AC2FE31FE900E6A70D /* Torrent Control.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D98198B72FE31FE900E6A70D /* Torrent Control Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D98198D82FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control Extension (iOS)" */;
+			buildPhases = (
+				D98198B42FE31FE900E6A70D /* Sources */,
+				D98198B52FE31FE900E6A70D /* Frameworks */,
+				D98198B62FE31FE900E6A70D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Torrent Control Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Torrent Control Extension (iOS)";
+			productReference = D98198B82FE31FE900E6A70D /* Torrent Control Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D98198C12FE31FE900E6A70D /* Torrent Control Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D98198DF2FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control Extension (macOS)" */;
+			buildPhases = (
+				D98198BE2FE31FE900E6A70D /* Sources */,
+				D98198BF2FE31FE900E6A70D /* Frameworks */,
+				D98198C02FE31FE900E6A70D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Torrent Control Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Torrent Control Extension (macOS)";
+			productReference = D98198C22FE31FE900E6A70D /* Torrent Control Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D98198872FE31FE700E6A70D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					D98198992FE31FE900E6A70D = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					D98198AB2FE31FE900E6A70D = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					D98198B72FE31FE900E6A70D = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					D98198C12FE31FE900E6A70D = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = D981988A2FE31FE700E6A70D /* Build configuration list for PBXProject "Torrent Control" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D98198862FE31FE700E6A70D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D981989B2FE31FE900E6A70D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D98198992FE31FE900E6A70D /* Torrent Control (iOS) */,
+				D98198AB2FE31FE900E6A70D /* Torrent Control (macOS) */,
+				D98198B72FE31FE900E6A70D /* Torrent Control Extension (iOS) */,
+				D98198C12FE31FE900E6A70D /* Torrent Control Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D98198982FE31FE900E6A70D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98198CA2FE31FE900E6A70D /* Icon.png in Resources */,
+				D98198A32FE31FE900E6A70D /* LaunchScreen.storyboard in Resources */,
+				D98198C82FE31FE900E6A70D /* Main.html in Resources */,
+				D98198CE2FE31FE900E6A70D /* Script.js in Resources */,
+				D98198D22FE31FE900E6A70D /* Assets.xcassets in Resources */,
+				D98198A62FE31FE900E6A70D /* Main.storyboard in Resources */,
+				D98198CC2FE31FE900E6A70D /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198AA2FE31FE900E6A70D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98198CB2FE31FE900E6A70D /* Icon.png in Resources */,
+				D98198CD2FE31FE900E6A70D /* Style.css in Resources */,
+				D98198B22FE31FE900E6A70D /* Main.storyboard in Resources */,
+				D98198CF2FE31FE900E6A70D /* Script.js in Resources */,
+				D98198D32FE31FE900E6A70D /* Assets.xcassets in Resources */,
+				D98198C92FE31FE900E6A70D /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198B62FE31FE900E6A70D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98199032FE31FE900E6A70D /* _locales in Resources */,
+				D98199042FE31FE900E6A70D /* icon in Resources */,
+				D98199012FE31FE900E6A70D /* content-script.js in Resources */,
+				D98199002FE31FE900E6A70D /* lib in Resources */,
+				D98199022FE31FE900E6A70D /* background.html in Resources */,
+				D98198FF2FE31FE900E6A70D /* view in Resources */,
+				D98198FE2FE31FE900E6A70D /* manifest.json in Resources */,
+				D98198FD2FE31FE900E6A70D /* base64.js in Resources */,
+				D98198FB2FE31FE900E6A70D /* util.js in Resources */,
+				D98198FC2FE31FE900E6A70D /* index.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198C02FE31FE900E6A70D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98198F92FE31FE900E6A70D /* _locales in Resources */,
+				D98198FA2FE31FE900E6A70D /* icon in Resources */,
+				D98198F72FE31FE900E6A70D /* content-script.js in Resources */,
+				D98198F62FE31FE900E6A70D /* lib in Resources */,
+				D98198F82FE31FE900E6A70D /* background.html in Resources */,
+				D98198F52FE31FE900E6A70D /* view in Resources */,
+				D98198F42FE31FE900E6A70D /* manifest.json in Resources */,
+				D98198F32FE31FE900E6A70D /* base64.js in Resources */,
+				D98198F12FE31FE900E6A70D /* util.js in Resources */,
+				D98198F22FE31FE900E6A70D /* index.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D98198962FE31FE900E6A70D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98198D02FE31FE900E6A70D /* ViewController.swift in Sources */,
+				D981989E2FE31FE900E6A70D /* AppDelegate.swift in Sources */,
+				D98198A02FE31FE900E6A70D /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198A82FE31FE900E6A70D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98198D12FE31FE900E6A70D /* ViewController.swift in Sources */,
+				D98198AF2FE31FE900E6A70D /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198B42FE31FE900E6A70D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98198D42FE31FE900E6A70D /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D98198BE2FE31FE900E6A70D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D98198D52FE31FE900E6A70D /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D98198BB2FE31FE900E6A70D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D98198B72FE31FE900E6A70D /* Torrent Control Extension (iOS) */;
+			targetProxy = D98198BA2FE31FE900E6A70D /* PBXContainerItemProxy */;
+		};
+		D98198C52FE31FE900E6A70D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D98198C12FE31FE900E6A70D /* Torrent Control Extension (macOS) */;
+			targetProxy = D98198C42FE31FE900E6A70D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D981988D2FE31FE700E6A70D /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D981988E2FE31FE700E6A70D /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		D98198A12FE31FE900E6A70D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D98198A22FE31FE900E6A70D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		D98198A42FE31FE900E6A70D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D98198A52FE31FE900E6A70D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		D98198B02FE31FE900E6A70D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D98198B12FE31FE900E6A70D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D98198D62FE31FE900E6A70D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 57G8J46Z2T;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D98198D72FE31FE900E6A70D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 57G8J46Z2T;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D98198D92FE31FE900E6A70D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl.Extension;
+				PRODUCT_NAME = "Torrent Control Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D98198DA2FE31FE900E6A70D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl.Extension;
+				PRODUCT_NAME = "Torrent Control Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D98198DD2FE31FE900E6A70D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl;
+				PRODUCT_NAME = "Torrent Control";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D98198DE2FE31FE900E6A70D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl;
+				PRODUCT_NAME = "Torrent Control";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D98198E02FE31FE900E6A70D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl.Extension;
+				PRODUCT_NAME = "Torrent Control Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D98198E12FE31FE900E6A70D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl.Extension;
+				PRODUCT_NAME = "Torrent Control Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D98198E42FE31FE900E6A70D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl;
+				PRODUCT_NAME = "Torrent Control";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D98198E52FE31FE900E6A70D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Torrent Control";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebelancap.TorrentControl;
+				PRODUCT_NAME = "Torrent Control";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D981988A2FE31FE700E6A70D /* Build configuration list for PBXProject "Torrent Control" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D98198D62FE31FE900E6A70D /* Debug */,
+				D98198D72FE31FE900E6A70D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D98198D82FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D98198D92FE31FE900E6A70D /* Debug */,
+				D98198DA2FE31FE900E6A70D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D98198DC2FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D98198DD2FE31FE900E6A70D /* Debug */,
+				D98198DE2FE31FE900E6A70D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D98198DF2FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D98198E02FE31FE900E6A70D /* Debug */,
+				D98198E12FE31FE900E6A70D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D98198E32FE31FE900E6A70D /* Build configuration list for PBXNativeTarget "Torrent Control (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D98198E42FE31FE900E6A70D /* Debug */,
+				D98198E52FE31FE900E6A70D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D98198872FE31FE700E6A70D /* Project object */;
+}

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode — user state & build output
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Release artifacts (attach these to GitHub Releases, don't commit them)
+*.ipa
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+
+# Local export config (contains your Apple Team ID)
+ExportOptions.plist
